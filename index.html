@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Workout">
@@ -81,6 +81,7 @@ nav{background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:bl
 .week i{display:block;height:10px;border-radius:6px;background:var(--line);margin-bottom:5px}
 .week .one i{background:#4f7df0}.week .multi i,.cal .hit.multi{background:#10276e;border-color:#4f7df0}
 .cal .hit{background:#4f7df0;border-color:#4f7df0}
+html,body,button{touch-action:pan-x pan-y}input,textarea{font-size:16px}
 </style></head><body><main id="app"></main>
 <nav><button data-a="tab" data-k="today">Today</button><button data-a="tab" data-k="log">Log</button><button data-a="tab" data-k="temps">Templates</button></nav>
 <script>
